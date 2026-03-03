@@ -1,0 +1,25 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap');
+
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.kinetic-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 5rem;
+  font-style: italic;
+  gap: -5rem;
+  cursor: pointer;
+}
+
+.kinetic-row {
+  display: flex;
+  justify-content: center;
+}
